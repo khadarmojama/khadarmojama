@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Khadar</h1>
 
-<p align="center">
-  Computer Science Student • Frontend Developer in Progress
-</p>
-
 ---
 
 ## 👨‍💻 About Me
@@ -19,14 +15,7 @@ I'm a Computer Science student with a passion for web development. I enjoy build
 
 ## 🛠️ Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode)
-
----
-
-## 📫 Connect with Me
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_USERNAME
+![My Skills](https://skillicons.dev/icons?i=tailwind,js,react,git)
 
 ---
 
