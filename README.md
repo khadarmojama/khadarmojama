@@ -12,11 +12,12 @@ I'm a Computer Science student with a passion for web development. I enjoy build
 - 🎯 Goal: Become a Full-Stack Software Engineer
 
 ---
+## 🚀 Projects
+- **Goobolabs/git-github-bootcamp** (https://github.com/goobolabs/git-github-bootcamp)
+- **React Projects** (https://github.com/khadarmojama/react-projects)
+
 
 ## 🛠️ Tech Stack
 
 ![My Skills](https://skillicons.dev/icons?i=tailwind,js,react,git)
 
----
-
-> *"The best way to learn programming is by building projects."* 🚀
